@@ -4,42 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Internet & HTML Reference Guide</title>
-     <title>HTML Tags Table</title>
-
-    <style>
-        body{
-            font-family: Arial, sans-serif;
-            margin: 20px;
-        }
-
-        table{
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        th{
-            background-color: #4CAF50;
-            color: white;
-        }
-
-        th, td{
-            border: 1px solid black;
-            padding: 10px;
-            text-align: left;
-        }
-
-        tr:nth-child(even){
-            background-color: #f2f2f2;
-        }
-
-        tr:hover{
-            background-color: #ddd;
-        }
-
-        h1{
-            text-align: center;
-        }
-    </style>
+     
 </head>
 <body>
   <header>
@@ -64,6 +29,7 @@
 
         </ul>
     </nav>
+    <img width="900" src="img/webtechexperts-social-media-5187243.png" alt="">
   </header> 
   <section id="internet">
     <h2>What is the internet?</h2>
@@ -174,7 +140,7 @@
 <p><strong>Purpose:</strong> Displays an image.</p>
 <pre>
     <code>
-<img src="flower.jpg" alt="Flower">
+<img width="500" src="img/img 2.png" alt="HTML">
 </code>
 </pre>
 <p><strong>Output:</strong> Shows the image on the page.</p>
@@ -303,7 +269,7 @@ Hello<br>World
        <h3>&lt;audio&gt; Tag</h3>
 <p><strong>Purpose:</strong> Embeds audio.</p><pre><code>
 <audio controls>
-<source src="song.mp3">
+<source src="audio/the_mountain-background-music-159125.mp3">
 </audio>
 </code>
 </pre>
@@ -318,7 +284,7 @@ Hello<br>World
 <pre>
     <code>
 <video controls width="300">
-<source src="movie.mp4">
+<source src="video/75140-554536475.mp4">
 </video>
 </code>
 </pre>
@@ -573,7 +539,7 @@ Line 2
        <h3>&lt;iframe&gt; Tag</h3>
 <p><strong>Purpose:</strong> Embeds another webpage.</p><pre>
 <code>
-<iframe src="https://example.com"></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UXsomnDkntI?si=am-YU97sEtKPqzUp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>">
 </code>
 </pre><p><strong>Output:</strong> Displays another webpage inside the current page.
 </p>
@@ -839,7 +805,7 @@ alert("Hello");
 <p><strong>Purpose:</strong> Groups media content.</p><pre>
 <code>
 <figure>
-<img src="flower.jpg">
+<img src="img/img 4.png" alt="Basic HTML" width="500">
 </figure>
 </code>
 
@@ -855,7 +821,9 @@ alert("Hello");
 <p><strong>Purpose:</strong> Adds caption to a figure.
 </p><pre>
 <code>
-<figcaption>Beautiful Flower</figcaption>
+<figcaption>
+    Figure 1: Basic HTML
+</figcaption>
 </code>
 
 </pre><p><strong>Output:</strong> Shows figure caption.
@@ -1127,7 +1095,8 @@ alert("Hello");
        <h3>&lt;source&gt; Tag</h3>
 <p><strong>Purpose:</strong> Specifies media source.</p><pre>
 <code>
-<source src="song.mp3">
+<source src="audio/the_mountain-background-music-159125.mp3" type="audio/mp3">
+
 </code>
 
 </pre><p><strong>Output:</strong>  Provides media file.
@@ -1200,85 +1169,93 @@ alert("Hello");
 
     <h1>HTML Tags Reference Table</h1>
 
-    <table>
+   <table border="1">
+    <thead>
         <tr>
-            <th>No</th>
             <th>Tag</th>
             <th>Purpose</th>
-            <th>Example</th>
+            <th>Example Code</th>
+            <th>Output</th>
         </tr>
-
-        <tr>
-            <td>1</td>
-            <td>&lt;html&gt;</td>
-            <td>Root element of an HTML document</td>
-            <td>&lt;html&gt;&lt;/html&gt;</td>
-        </tr>
-
-        <tr>
-            <td>2</td>
-            <td>&lt;head&gt;</td>
-            <td>Contains metadata</td>
-            <td>&lt;head&gt;&lt;/head&gt;</td>
-        </tr>
-
-        <tr>
-            <td>3</td>
-            <td>&lt;title&gt;</td>
-            <td>Defines page title</td>
-            <td>&lt;title&gt;My Page&lt;/title&gt;</td>
-        </tr>
-
-        <tr>
-            <td>4</td>
-            <td>&lt;body&gt;</td>
-            <td>Contains visible content</td>
-            <td>&lt;body&gt;Hello&lt;/body&gt;</td>
-        </tr>
-
-        <tr>
-            <td>5</td>
-            <td>&lt;h1&gt;</td>
-            <td>Main heading</td>
-            <td>&lt;h1&gt;Welcome&lt;/h1&gt;</td>
-        </tr>
-
-        <tr>
-            <td>6</td>
-            <td>&lt;p&gt;</td>
-            <td>Paragraph</td>
-            <td>&lt;p&gt;This is a paragraph&lt;/p&gt;</td>
-        </tr>
-
-        <tr>
-            <td>7</td>
-            <td>&lt;a&gt;</td>
-            <td>Creates hyperlinks</td>
-            <td>&lt;a href="#"&gt;Link&lt;/a&gt;</td>
-        </tr>
-
-        <tr>
-            <td>8</td>
-            <td>&lt;img&gt;</td>
-            <td>Displays images</td>
-            <td>&lt;img src="image.jpg"&gt;</td>
-        </tr>
-
-        <tr>
-            <td>9</td>
-            <td>&lt;table&gt;</td>
-            <td>Creates a table</td>
-            <td>&lt;table&gt;&lt;/table&gt;</td>
-        </tr>
-
-        <tr>
-            <td>10</td>
-            <td>&lt;form&gt;</td>
-            <td>Creates a form</td>
-            <td>&lt;form&gt;&lt;/form&gt;</td>
-        </tr>
-
-    </table>
+    </thead>
+    <tbody>
+        <tr><td>&lt;h1&gt;</td><td>Defines the most important heading</td><td>&lt;h1&gt;Welcome to My Website&lt;/h1&gt;</td><td>Displays a large main heading</td></tr>
+        <tr><td>&lt;p&gt;</td><td>Defines a paragraph</td><td>&lt;p&gt;This is a paragraph.&lt;/p&gt;</td><td>Displays paragraph text</td></tr>
+        <tr><td>&lt;a&gt;</td><td>Creates a hyperlink</td><td>&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;</td><td>Creates a clickable link</td></tr>
+        <tr><td>&lt;img&gt;</td><td>Displays an image</td><td>&lt;img src="flower.jpg" alt="Flower"&gt;</td><td>Shows the image on the page</td></tr>
+        <tr><td>&lt;br&gt;</td><td>Inserts a line break</td><td>Hello&lt;br&gt;World</td><td>"World" appears on the next line</td></tr>
+        <tr><td>&lt;hr&gt;</td><td>Creates a horizontal line</td><td>&lt;hr&gt;</td><td>Displays a horizontal divider</td></tr>
+        <tr><td>&lt;strong&gt;</td><td>Indicates important text</td><td>&lt;strong&gt;Important Notice&lt;/strong&gt;</td><td>Displays bold important text</td></tr>
+        <tr><td>&lt;em&gt;</td><td>Emphasizes text</td><td>&lt;em&gt;Important word&lt;/em&gt;</td><td>Displays italicized text</td></tr>
+        <tr><td>&lt;ul&gt;</td><td>Creates an unordered list</td><td>&lt;ul&gt;&lt;li&gt;Apple&lt;/li&gt;&lt;li&gt;Mango&lt;/li&gt;&lt;/ul&gt;</td><td>Displays a bulleted list</td></tr>
+        <tr><td>&lt;ol&gt;</td><td>Creates an ordered list</td><td>&lt;ol&gt;&lt;li&gt;Step 1&lt;/li&gt;&lt;li&gt;Step 2&lt;/li&gt;&lt;/ol&gt;</td><td>Displays a numbered list</td></tr>
+        <tr><td>&lt;li&gt;</td><td>Defines a list item</td><td>&lt;li&gt;Apple&lt;/li&gt;</td><td>Displays items within a list</td></tr>
+        <tr><td>&lt;dl&gt;</td><td>Creates a description list</td><td>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;HyperText Markup Language&lt;/dd&gt;&lt;/dl&gt;</td><td>Displays terms and their descriptions</td></tr>
+        <tr><td>&lt;dt&gt;</td><td>Defines a term in a description list</td><td>&lt;dt&gt;HTML&lt;/dt&gt;</td><td>Displays the term being described</td></tr>
+        <tr><td>&lt;dd&gt;</td><td>Defines the description of a term</td><td>&lt;dd&gt;HyperText Markup Language&lt;/dd&gt;</td><td>Displays the explanation of the term</td></tr>
+        <tr><td>&lt;div&gt;</td><td>Defines a division or section</td><td>&lt;div&gt;This is a container.&lt;/div&gt;</td><td>Groups content together as a block element</td></tr>
+        <tr><td>&lt;span&gt;</td><td>Defines an inline container for text</td><td>&lt;span&gt;Hello World&lt;/span&gt;</td><td>Displays text inline without creating a new line</td></tr>
+        <tr><td>&lt;table&gt;</td><td>Creates a table</td><td>&lt;table border="1"&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;&lt;/table&gt;</td><td>Displays data in rows and columns</td></tr>
+        <tr><td>&lt;th&gt;</td><td>Defines table header</td><td>&lt;th&gt;Name&lt;/th&gt;</td><td>Displays header cell</td></tr>
+        <tr><td>&lt;tr&gt;</td><td>Defines table row</td><td>&lt;tr&gt;&lt;/tr&gt;</td><td>Creates a row</td></tr>
+        <tr><td>&lt;td&gt;</td><td>Defines table data</td><td>&lt;td&gt;John&lt;/td&gt;</td><td>Displays table data</td></tr>
+        <tr><td>&lt;thead&gt;</td><td>Groups table headers</td><td>&lt;thead&gt;&lt;/thead&gt;</td><td>Defines header section</td></tr>
+        <tr><td>&lt;tbody&gt;</td><td>Groups table body</td><td>&lt;tbody&gt;&lt;/tbody&gt;</td><td>Defines main table content</td></tr>
+        <tr><td>&lt;tfoot&gt;</td><td>Groups table footer</td><td>&lt;tfoot&gt;&lt;/tfoot&gt;</td><td>Defines footer rows</td></tr>
+        <tr><td>&lt;caption&gt;</td><td>Adds table title</td><td>&lt;caption&gt;Student List&lt;/caption&gt;</td><td>Displays table caption</td></tr>
+        <tr><td>&lt;colgroup&gt;</td><td>Groups table columns</td><td>&lt;colgroup&gt;&lt;/colgroup&gt;</td><td>Helps style columns</td></tr>
+        <tr><td>&lt;col&gt;</td><td>Defines column properties</td><td>&lt;col span="1"&gt;</td><td>Styles specific columns</td></tr>
+        <tr><td>&lt;form&gt;</td><td>Creates a form</td><td>&lt;form&gt;&lt;input type="text"&gt;&lt;button&gt;Submit&lt;/button&gt;&lt;/form&gt;</td><td>Displays an input field and button</td></tr>
+        <tr><td>&lt;input&gt;</td><td>Creates input fields</td><td>&lt;input type="text"&gt;</td><td>Displays a text box</td></tr>
+        <tr><td>&lt;textarea&gt;</td><td>Creates multi-line text input</td><td>&lt;textarea&gt;&lt;/textarea&gt;</td><td>Displays a large text box</td></tr>
+        <tr><td>&lt;button&gt;</td><td>Creates a clickable button</td><td>&lt;button&gt;Click Me&lt;/button&gt;</td><td>Displays a button</td></tr>
+        <tr><td>&lt;label&gt;</td><td>Labels form controls</td><td>&lt;label&gt;Name:&lt;/label&gt;</td><td>Displays descriptive text</td></tr>
+        <tr><td>&lt;select&gt;</td><td>Creates a dropdown menu</td><td>&lt;select&gt;&lt;option&gt;Apple&lt;/option&gt;&lt;/select&gt;</td><td>Displays a dropdown</td></tr>
+        <tr><td>&lt;option&gt;</td><td>Defines dropdown options</td><td>&lt;option&gt;Mango&lt;/option&gt;</td><td>Adds an option to a dropdown</td></tr>
+        <tr><td>&lt;optgroup&gt;</td><td>Groups dropdown options</td><td>&lt;optgroup label="Fruits"&gt;&lt;/optgroup&gt;</td><td>Organizes options</td></tr>
+        <tr><td>&lt;fieldset&gt;</td><td>Groups form elements</td><td>&lt;fieldset&gt;&lt;/fieldset&gt;</td><td>Displays grouped fields</td></tr>
+        <tr><td>&lt;legend&gt;</td><td>Adds title to fieldset</td><td>&lt;legend&gt;User Details&lt;/legend&gt;</td><td>Displays fieldset title</td></tr>
+        <tr><td>&lt;audio&gt;</td><td>Embeds audio</td><td>&lt;audio controls&gt;&lt;source src="song.mp3"&gt;&lt;/audio&gt;</td><td>Displays an audio player</td></tr>
+        <tr><td>&lt;video&gt;</td><td>Embeds video</td><td>&lt;video controls width="300"&gt;&lt;source src="movie.mp4"&gt;&lt;/video&gt;</td><td>Displays a video player</td></tr>
+        <tr><td>&lt;source&gt;</td><td>Specifies media source</td><td>&lt;source src="song.mp3"&gt;</td><td>Provides media file</td></tr>
+        <tr><td>&lt;track&gt;</td><td>Adds subtitles to videos</td><td>&lt;track kind="subtitles"&gt;</td><td>Displays captions/subtitles</td></tr>
+        <tr><td>&lt;details&gt;</td><td>Creates expandable content</td><td>&lt;details&gt;&lt;summary&gt;Click Here&lt;/summary&gt;&lt;p&gt;Hidden&lt;/p&gt;&lt;/details&gt;</td><td>Shows collapsible content</td></tr>
+        <tr><td>&lt;b&gt;</td><td>Displays text in bold</td><td>&lt;b&gt;Bold Text&lt;/b&gt;</td><td>Shows bold text</td></tr>
+        <tr><td>&lt;i&gt;</td><td>Displays text in italic</td><td>&lt;i&gt;Italic Text&lt;/i&gt;</td><td>Shows italic text</td></tr>
+        <tr><td>&lt;mark&gt;</td><td>Highlights text</td><td>&lt;mark&gt;Important&lt;/mark&gt;</td><td>Displays highlighted text</td></tr>
+        <tr><td>&lt;small&gt;</td><td>Displays smaller text</td><td>&lt;small&gt;Copyright 2026&lt;/small&gt;</td><td>Shows text in a smaller font size</td></tr>
+        <tr><td>&lt;sub&gt;</td><td>Defines subscript text</td><td>H&lt;sub&gt;2&lt;/sub&gt;O</td><td>H₂O</td></tr>
+        <tr><td>&lt;sup&gt;</td><td>Defines superscript text</td><td>x&lt;sup&gt;2&lt;/sup&gt;</td><td>x²</td></tr>
+        <tr><td>&lt;blockquote&gt;</td><td>Displays a long quotation</td><td>&lt;blockquote&gt;Learning never exhausts the mind.&lt;/blockquote&gt;</td><td>Shows an indented quotation</td></tr>
+        <tr><td>&lt;q&gt;</td><td>Defines a short quotation</td><td>&lt;q&gt;Hello World&lt;/q&gt;</td><td>Displays text with quotation marks</td></tr>
+        <tr><td>&lt;code&gt;</td><td>Displays computer code</td><td>&lt;code&gt;System.out.println("Hello");&lt;/code&gt;</td><td>Shows text in a monospace font</td></tr>
+        <tr><td>&lt;pre&gt;</td><td>Displays preformatted text</td><td>&lt;pre&gt;Line 1\nLine 2&lt;/pre&gt;</td><td>Preserves spaces and line breaks</td></tr>
+        <tr><td>&lt;iframe&gt;</td><td>Embeds another webpage</td><td>&lt;iframe src="https://example.com"&gt;&lt;/iframe&gt;</td><td>Displays another webpage inside the current page</td></tr>
+        <tr><td>&lt;progress&gt;</td><td>Shows task progress</td><td>&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</td><td>Displays a progress bar at 70%</td></tr>
+        <tr><td>&lt;meter&gt;</td><td>Displays a measurement within a known range</td><td>&lt;meter value="0.8"&gt;&lt;/meter&gt;</td><td>Shows a meter gauge indicating 80%</td></tr>
+        <tr><td>&lt;canvas&gt;</td><td>Provides a drawing area for graphics</td><td>&lt;canvas width="200" height="100"&gt;&lt;/canvas&gt;</td><td>Displays a blank drawing area</td></tr>
+        <tr><td>&lt;html&gt;</td><td>Root element of an HTML document</td><td>&lt;html&gt;&lt;/html&gt;</td><td>Contains the entire webpage</td></tr>
+        <tr><td>&lt;head&gt;</td><td>Contains metadata about the webpage</td><td>&lt;head&gt;&lt;/head&gt;</td><td>Stores information not directly displayed</td></tr>
+        <tr><td>&lt;title&gt;</td><td>Sets the webpage title</td><td>&lt;title&gt;My Website&lt;/title&gt;</td><td>Displays text in the browser tab</td></tr>
+        <tr><td>&lt;body&gt;</td><td>Contains visible webpage content</td><td>&lt;body&gt;Hello World&lt;/body&gt;</td><td>Displays content on the page</td></tr>
+        <tr><td>&lt;meta&gt;</td><td>Provides metadata</td><td>&lt;meta charset="UTF-8"&gt;</td><td>Defines character encoding</td></tr>
+        <tr><td>&lt;link&gt;</td><td>Links external resources</td><td>&lt;link rel="stylesheet" href="style.css"&gt;</td><td>Connects a CSS file</td></tr>
+        <tr><td>&lt;style&gt;</td><td>Adds internal CSS</td><td>&lt;style&gt;p{color:red;}&lt;/style&gt;</td><td>Styles webpage elements</td></tr>
+        <tr><td>&lt;script&gt;</td><td>Embeds JavaScript</td><td>&lt;script&gt;alert("Hello");&lt;/script&gt;</td><td>Executes JavaScript</td></tr>
+        <tr><td>&lt;noscript&gt;</td><td>Content shown when JavaScript is disabled</td><td>&lt;noscript&gt;Enable JavaScript&lt;/noscript&gt;</td><td>Displays fallback message</td></tr>
+        <tr><td>&lt;header&gt;</td><td>Defines page header</td><td>&lt;header&gt;My Website&lt;/header&gt;</td><td>Displays introductory content</td></tr>
+        <tr><td>&lt;footer&gt;</td><td>Defines page footer</td><td>&lt;footer&gt;Copyright 2026&lt;/footer&gt;</td><td>Displays footer content</td></tr>
+        <tr><td>&lt;nav&gt;</td><td>Defines navigation links</td><td>&lt;nav&gt;Home | About&lt;/nav&gt;</td><td>Displays navigation menu</td></tr>
+        <tr><td>&lt;main&gt;</td><td>Contains main content</td><td>&lt;main&gt;Main Content&lt;/main&gt;</td><td>Displays primary page content</td></tr>
+        <tr><td>&lt;section&gt;</td><td>Groups related content</td><td>&lt;section&gt;News&lt;/section&gt;</td><td>Creates a content section</td></tr>
+        <tr><td>&lt;article&gt;</td><td>Defines independent content</td><td>&lt;article&gt;Blog Post&lt;/article&gt;</td><td>Displays article content</td></tr>
+        <tr><td>&lt;aside&gt;</td><td>Defines sidebar content</td><td>&lt;aside&gt;Advertisements&lt;/aside&gt;</td><td>Displays related information</td></tr>
+        <tr><td>&lt;figure&gt;</td><td>Groups media content</td><td>&lt;figure&gt;&lt;img src="flower.jpg"&gt;&lt;/figure&gt;</td><td>Displays media as a figure</td></tr>
+        <tr><td>&lt;figcaption&gt;</td><td>Adds caption to a figure</td><td>&lt;figcaption&gt;Beautiful Flower&lt;/figcaption&gt;</td><td>Shows figure caption</td></tr>
+        <tr><td>&lt;time&gt;</td><td>Represents date or time</td><td>&lt;time&gt;10:00 AM&lt;/time&gt;</td><td>Displays time information</td></tr>
+        <tr><td>&lt;address&gt;</td><td>Displays contact information</td><td>&lt;address&gt;123 Main Street&lt;/address&gt;</td><td>Shows contact details</td></tr>
+    </tbody>
+</table>
 
 
 </main>
